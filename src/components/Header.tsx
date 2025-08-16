@@ -28,7 +28,7 @@ const Header = () => {
             <Link to="/about" className="text-white/90 hover:text-white transition-colors">關於我們</Link>
             <a href="#news" className="text-white/90 hover:text-white transition-colors">活動訊息</a>
             <a href="#media" className="text-white/90 hover:text-white transition-colors">影音視頻</a>
-            <a href="#publications" className="text-white/90 hover:text-white transition-colors">出版著作</a>
+            <Link to="/publications" className="text-white/90 hover:text-white transition-colors">出版著作</Link>
             <a href="#contact" className="text-white/90 hover:text-white transition-colors">聯絡我們</a>
             <Button variant="secondary" size="sm" className="ml-4">
               活動報名
@@ -51,7 +51,7 @@ const Header = () => {
               <Link to="/about" className="text-white/90 hover:text-white transition-colors py-2">關於我們</Link>
               <a href="#news" className="text-white/90 hover:text-white transition-colors py-2">活動訊息</a>
               <a href="#media" className="text-white/90 hover:text-white transition-colors py-2">影音視頻</a>
-              <a href="#publications" className="text-white/90 hover:text-white transition-colors py-2">出版著作</a>
+              <Link to="/publications" className="text-white/90 hover:text-white transition-colors py-2">出版著作</Link>
               <a href="#contact" className="text-white/90 hover:text-white transition-colors py-2">聯絡我們</a>
               <Button variant="secondary" size="sm" className="self-start mt-2">
                 活動報名
