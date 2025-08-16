@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -24,7 +25,7 @@ const Header = () => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
-            <a href="#about" className="text-white/90 hover:text-white transition-colors">關於我們</a>
+            <Link to="/about" className="text-white/90 hover:text-white transition-colors">關於我們</Link>
             <a href="#news" className="text-white/90 hover:text-white transition-colors">活動訊息</a>
             <a href="#media" className="text-white/90 hover:text-white transition-colors">影音視頻</a>
             <a href="#publications" className="text-white/90 hover:text-white transition-colors">出版著作</a>
@@ -47,7 +48,7 @@ const Header = () => {
         {isMenuOpen && (
           <nav className="md:hidden mt-4 pt-4 border-t border-white/20">
             <div className="flex flex-col space-y-4">
-              <a href="#about" className="text-white/90 hover:text-white transition-colors py-2">關於我們</a>
+              <Link to="/about" className="text-white/90 hover:text-white transition-colors py-2">關於我們</Link>
               <a href="#news" className="text-white/90 hover:text-white transition-colors py-2">活動訊息</a>
               <a href="#media" className="text-white/90 hover:text-white transition-colors py-2">影音視頻</a>
               <a href="#publications" className="text-white/90 hover:text-white transition-colors py-2">出版著作</a>
