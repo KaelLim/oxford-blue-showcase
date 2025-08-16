@@ -61,7 +61,28 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				// Oxford Academic Colors
+				'oxford-blue': {
+					DEFAULT: 'hsl(var(--oxford-blue))',
+					light: 'hsl(var(--oxford-blue-light))',
+					dark: 'hsl(var(--oxford-blue-dark))'
+				},
+				'oxford-cream': 'hsl(var(--oxford-cream))',
+				'oxford-gold': 'hsl(var(--oxford-gold))',
+				'oxford-parchment': 'hsl(var(--oxford-parchment))'
+			},
+			fontFamily: {
+				'academic': ['var(--font-academic)'],
+				'modern': ['var(--font-modern)']
+			},
+			backgroundImage: {
+				'gradient-oxford': 'var(--gradient-oxford)',
+				'gradient-academic': 'var(--gradient-academic)'
+			},
+			boxShadow: {
+				'elegant': 'var(--shadow-elegant)',
+				'card': 'var(--shadow-card)'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
