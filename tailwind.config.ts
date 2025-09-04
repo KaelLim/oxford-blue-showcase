@@ -62,27 +62,43 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Oxford Academic Colors
+				// Oxford Professional Academic Colors
 				'oxford-blue': {
 					DEFAULT: 'hsl(var(--oxford-blue))',
 					light: 'hsl(var(--oxford-blue-light))',
-					dark: 'hsl(var(--oxford-blue-dark))'
+					dark: 'hsl(var(--oxford-blue-dark))',
+					muted: 'hsl(var(--oxford-blue-muted))'
 				},
 				'oxford-cream': 'hsl(var(--oxford-cream))',
 				'oxford-gold': 'hsl(var(--oxford-gold))',
-				'oxford-parchment': 'hsl(var(--oxford-parchment))'
+				'oxford-parchment': 'hsl(var(--oxford-parchment))',
+				'oxford-stone': 'hsl(var(--oxford-stone))',
+				'oxford-charcoal': 'hsl(var(--oxford-charcoal))'
 			},
 			fontFamily: {
 				'academic': ['var(--font-academic)'],
-				'modern': ['var(--font-modern)']
+				'modern': ['var(--font-modern)'],
+				'display': ['var(--font-display)']
 			},
 			backgroundImage: {
 				'gradient-oxford': 'var(--gradient-oxford)',
-				'gradient-academic': 'var(--gradient-academic)'
+				'gradient-academic': 'var(--gradient-academic)',
+				'gradient-hero': 'var(--gradient-hero)',
+				'gradient-subtle': 'var(--gradient-subtle)'
 			},
 			boxShadow: {
 				'elegant': 'var(--shadow-elegant)',
-				'card': 'var(--shadow-card)'
+				'card': 'var(--shadow-card)',
+				'subtle': 'var(--shadow-subtle)',
+				'inset': 'var(--shadow-inset)'
+			},
+			spacing: {
+				'xs': 'var(--space-xs)',
+				'sm': 'var(--space-sm)',
+				'md': 'var(--space-md)',
+				'lg': 'var(--space-lg)',
+				'xl': 'var(--space-xl)',
+				'2xl': 'var(--space-2xl)'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

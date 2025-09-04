@@ -2,19 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Oxford University Design System - Academic Excellence */
+/* Oxford University Design System - Professional Academic Excellence */
 
 @layer base {
   :root {
-    /* Oxford Blue - Primary Brand Colors */
-    --oxford-blue: 212 100% 14%;
-    --oxford-blue-light: 212 80% 20%;
-    --oxford-blue-dark: 212 100% 10%;
+    /* Oxford Blue - Refined Primary Brand Colors */
+    --oxford-blue: 212 100% 12%;
+    --oxford-blue-light: 212 85% 18%;
+    --oxford-blue-dark: 212 100% 8%;
+    --oxford-blue-muted: 212 40% 45%;
     
-    /* Academic Cream & Gold */
-    --oxford-cream: 45 25% 95%;
-    --oxford-gold: 45 95% 60%;
-    --oxford-parchment: 45 15% 88%;
+    /* Sophisticated Academic Palette */
+    --oxford-cream: 42 28% 98%;
+    --oxford-gold: 45 88% 52%;
+    --oxford-parchment: 42 18% 92%;
+    --oxford-stone: 20 12% 85%;
+    --oxford-charcoal: 210 15% 25%;
     
     /* Semantic Design Tokens */
     --background: 0 0% 100%;
@@ -45,20 +48,35 @@
     --input: 45 15% 88%;
     --ring: 212 100% 14%;
     
-    /* Academic Typography & Spacing */
-    --font-academic: 'Crimson Text', 'Times New Roman', serif;
-    --font-modern: 'Inter', 'Helvetica Neue', sans-serif;
+    /* Professional Typography System */
+    --font-academic: 'Crimson Pro', 'Crimson Text', 'Times New Roman', serif;
+    --font-modern: 'Inter', 'Helvetica Neue', 'Arial', sans-serif;
+    --font-display: 'Playfair Display', 'Times New Roman', serif;
     
-    /* Elegant Gradients */
-    --gradient-oxford: linear-gradient(135deg, hsl(var(--oxford-blue)), hsl(var(--oxford-blue-light)));
-    --gradient-academic: linear-gradient(180deg, hsl(var(--oxford-cream)), hsl(var(--oxford-parchment)));
+    /* Sophisticated Gradients */
+    --gradient-oxford: linear-gradient(135deg, hsl(var(--oxford-blue-dark)) 0%, hsl(var(--oxford-blue)) 50%, hsl(var(--oxford-blue-light)) 100%);
+    --gradient-academic: linear-gradient(160deg, hsl(var(--oxford-cream)) 0%, hsl(var(--oxford-parchment)) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(var(--oxford-blue-dark)) 0%, hsl(var(--oxford-blue)) 35%, hsl(var(--oxford-blue-light)) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--oxford-cream)) 0%, rgba(255,255,255,0.95) 100%);
     
-    /* Academic Shadows */
-    --shadow-elegant: 0 10px 40px -10px hsl(var(--oxford-blue) / 0.15);
-    --shadow-card: 0 4px 20px -5px hsl(var(--oxford-blue) / 0.1);
+    /* Refined Shadow System */
+    --shadow-elegant: 0 25px 50px -12px hsl(var(--oxford-blue) / 0.25);
+    --shadow-card: 0 8px 25px -5px hsl(var(--oxford-blue) / 0.12);
+    --shadow-subtle: 0 2px 8px -2px hsl(var(--oxford-blue) / 0.08);
+    --shadow-inset: inset 0 1px 0 hsl(var(--oxford-cream) / 0.6);
     
-    /* Smooth Transitions */
-    --transition-academic: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    /* Professional Transitions */
+    --transition-academic: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Professional Spacing Scale */
+    --space-unit: 0.25rem;
+    --space-xs: calc(var(--space-unit) * 2);
+    --space-sm: calc(var(--space-unit) * 3);
+    --space-md: calc(var(--space-unit) * 4);
+    --space-lg: calc(var(--space-unit) * 6);
+    --space-xl: calc(var(--space-unit) * 8);
+    --space-2xl: calc(var(--space-unit) * 12);
 
     --radius: 0.5rem;
 
@@ -121,20 +139,54 @@
 
 @layer base {
   * {
-    @apply border-border transition-[var(--transition-academic)];
+    @apply border-border;
+    transition: var(--transition-smooth);
   }
 
   body {
-    @apply bg-background text-foreground font-[var(--font-modern)] leading-relaxed;
+    @apply bg-background text-foreground font-[var(--font-modern)] leading-relaxed antialiased;
+    font-feature-settings: "liga" 1, "kern" 1;
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-[var(--font-academic)] font-semibold tracking-tight;
+    @apply font-[var(--font-display)] font-semibold tracking-tight;
+    text-rendering: optimizeLegibility;
+  }
+  
+  h1 {
+    @apply text-4xl lg:text-6xl leading-tight;
+    letter-spacing: -0.02em;
+  }
+  
+  h2 {
+    @apply text-3xl lg:text-4xl leading-tight;
+    letter-spacing: -0.01em;
+  }
+  
+  h3 {
+    @apply text-2xl lg:text-3xl leading-snug;
+  }
+  
+  p {
+    @apply text-base lg:text-lg leading-relaxed;
+    color: hsl(var(--oxford-charcoal));
   }
   
   .academic-hero {
-    background: var(--gradient-oxford);
+    background: var(--gradient-hero);
     box-shadow: var(--shadow-elegant);
+    position: relative;
+  }
+  
+  .academic-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.05) 100%);
+    z-index: 1;
   }
   
   .academic-card {
@@ -142,10 +194,80 @@
     border: 1px solid hsl(var(--border));
     box-shadow: var(--shadow-card);
     transition: var(--transition-academic);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .academic-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient-oxford);
+    transform: scaleX(0);
+    transition: var(--transition-academic);
   }
   
   .academic-card:hover {
-    transform: translateY(-2px);
+    transform: translateY(-4px) scale(1.02);
     box-shadow: var(--shadow-elegant);
+  }
+  
+  .academic-card:hover::before {
+    transform: scaleX(1);
+  }
+  
+  .professional-section {
+    padding: var(--space-2xl) 0;
+    position: relative;
+  }
+  
+  .professional-section:nth-child(even) {
+    background: var(--gradient-subtle);
+  }
+  
+  .text-gradient {
+    background: var(--gradient-oxford);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 200%;
+    animation: gradient 3s ease infinite;
+  }
+  
+  @keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  .glass-morphism {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+  }
+  
+  .professional-button {
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition-academic);
+  }
+  
+  .professional-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: var(--transition-academic);
+  }
+  
+  .professional-button:hover::before {
+    left: 100%;
   }
 }

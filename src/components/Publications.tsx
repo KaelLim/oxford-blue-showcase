@@ -69,13 +69,18 @@ const Publications = () => {
   ];
 
   return (
-    <section id="publications" className="py-20 bg-background">
+    <section id="publications" className="professional-section bg-gradient-subtle">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
+        {/* Enhanced Section Header */}
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center px-6 py-3 rounded-full glass-morphism mb-8 bg-oxford-blue/5">
+            <span className="text-sm font-semibold tracking-wider text-oxford-blue uppercase">Publications</span>
+          </div>
+          
+          <h2 className="text-5xl lg:text-6xl font-display font-bold mb-6 text-oxford-blue">
             出版著作
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-xl text-oxford-charcoal max-w-3xl mx-auto leading-relaxed">
             精選學術論文與專業著作，展現我們在各學術領域的研究成果與學術貢獻
           </p>
         </div>

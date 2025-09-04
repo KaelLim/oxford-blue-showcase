@@ -9,56 +9,78 @@ const Header = () => {
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
   return (
-    <header className="academic-hero sticky top-0 z-50">
-      <div className="container mx-auto px-6 py-4">
+    <header className="academic-hero sticky top-0 z-50 backdrop-blur-sm">
+      <div className="container mx-auto px-6 py-5">
         <div className="flex items-center justify-between">
-          {/* Logo */}
-          <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center border border-white/20">
-              <span className="text-white font-bold text-xl">OA</span>
+          {/* Enhanced Professional Logo */}
+          <Link to="/" className="flex items-center space-x-4 group">
+            <div className="relative">
+              <div className="w-14 h-14 glass-morphism rounded-full flex items-center justify-center border border-white/30 group-hover:border-oxford-gold/50 transition-all duration-300">
+                <span className="text-white font-bold text-xl tracking-tight">OA</span>
+              </div>
+              <div className="absolute -top-1 -right-1 w-4 h-4 bg-oxford-gold rounded-full border-2 border-white opacity-90"></div>
             </div>
             <div className="text-white">
-              <h1 className="text-xl font-bold">Oxford Academic</h1>
-              <p className="text-xs text-white/80">Institute of Excellence</p>
+              <h1 className="text-xl font-bold tracking-tight group-hover:text-oxford-gold transition-colors">Oxford Academic</h1>
+              <p className="text-xs text-white/80 uppercase tracking-wider font-medium">Institute of Excellence</p>
             </div>
-          </div>
+          </Link>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
-            <Link to="/about" className="text-white/90 hover:text-white transition-colors">關於我們</Link>
-            <a href="#news" className="text-white/90 hover:text-white transition-colors">活動訊息</a>
-            <a href="#media" className="text-white/90 hover:text-white transition-colors">影音視頻</a>
-            <Link to="/publications" className="text-white/90 hover:text-white transition-colors">出版著作</Link>
-            <a href="#contact" className="text-white/90 hover:text-white transition-colors">聯絡我們</a>
-            <Button variant="secondary" size="sm" className="ml-4">
+          {/* Professional Desktop Navigation */}
+          <nav className="hidden lg:flex items-center space-x-10">
+            <Link to="/about" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+              <span>關於我們</span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
+            </Link>
+            <a href="#news" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+              <span>活動訊息</span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#media" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+              <span>影音視頻</span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <Link to="/publications" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+              <span>出版著作</span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
+            </Link>
+            <a href="#contact" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+              <span>聯絡我們</span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <Button className="professional-button ml-6 bg-oxford-gold hover:bg-oxford-gold/90 text-oxford-blue font-semibold px-6 py-2 shadow-elegant border-0">
               活動報名
             </Button>
           </nav>
 
-          {/* Mobile Menu Button */}
+          {/* Enhanced Mobile Menu Button */}
           <button 
             onClick={toggleMenu}
-            className="md:hidden text-white p-2"
+            className="lg:hidden glass-morphism p-3 rounded-lg border border-white/30 hover:border-oxford-gold/50 transition-all duration-300"
           >
-            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            <div className="relative w-6 h-6">
+              <span className={`absolute left-0 top-1 w-6 h-0.5 bg-white transition-all duration-300 ${isMenuOpen ? 'rotate-45 top-3' : ''}`}></span>
+              <span className={`absolute left-0 top-3 w-6 h-0.5 bg-white transition-all duration-300 ${isMenuOpen ? 'opacity-0' : ''}`}></span>
+              <span className={`absolute left-0 top-5 w-6 h-0.5 bg-white transition-all duration-300 ${isMenuOpen ? '-rotate-45 top-3' : ''}`}></span>
+            </div>
           </button>
         </div>
 
-        {/* Mobile Navigation */}
-        {isMenuOpen && (
-          <nav className="md:hidden mt-4 pt-4 border-t border-white/20">
-            <div className="flex flex-col space-y-4">
-              <Link to="/about" className="text-white/90 hover:text-white transition-colors py-2">關於我們</Link>
-              <a href="#news" className="text-white/90 hover:text-white transition-colors py-2">活動訊息</a>
-              <a href="#media" className="text-white/90 hover:text-white transition-colors py-2">影音視頻</a>
-              <Link to="/publications" className="text-white/90 hover:text-white transition-colors py-2">出版著作</Link>
-              <a href="#contact" className="text-white/90 hover:text-white transition-colors py-2">聯絡我們</a>
-              <Button variant="secondary" size="sm" className="self-start mt-2">
+        {/* Enhanced Mobile Navigation */}
+        <div className={`lg:hidden transition-all duration-300 overflow-hidden ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
+          <nav className="mt-6 pt-6 border-t border-white/20">
+            <div className="flex flex-col space-y-6">
+              <Link to="/about" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">關於我們</Link>
+              <a href="#news" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">活動訊息</a>
+              <a href="#media" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">影音視頻</a>
+              <Link to="/publications" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">出版著作</Link>
+              <a href="#contact" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">聯絡我們</a>
+              <Button className="professional-button self-start mt-4 bg-oxford-gold hover:bg-oxford-gold/90 text-oxford-blue font-semibold px-6 py-2 shadow-elegant border-0">
                 活動報名
               </Button>
             </div>
           </nav>
-        )}
+        </div>
       </div>
     </header>
   );

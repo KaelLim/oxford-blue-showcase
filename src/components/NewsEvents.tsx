@@ -56,13 +56,18 @@ const NewsEvents = () => {
   ];
 
   return (
-    <section id="news" className="py-20 bg-background">
+    <section id="news" className="professional-section bg-background">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
+        {/* Enhanced Section Header */}
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center px-6 py-3 rounded-full glass-morphism mb-8 bg-oxford-blue/5">
+            <span className="text-sm font-semibold tracking-wider text-oxford-blue uppercase">News & Events</span>
+          </div>
+          
+          <h2 className="text-5xl lg:text-6xl font-display font-bold mb-6 text-oxford-blue">
             活動訊息
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-xl text-oxford-charcoal max-w-3xl mx-auto leading-relaxed">
             掌握最新學術動態，參與重要學術活動，與學界同仁共同成長
           </p>
         </div>
