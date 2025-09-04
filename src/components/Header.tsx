@@ -28,23 +28,50 @@ const Header = () => {
 
           {/* Professional Desktop Navigation */}
           <nav className="hidden lg:flex items-center space-x-10">
-            <Link to="/about" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+            <Link 
+              to="/about" 
+              className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group cursor-pointer"
+            >
               <span>關於我們</span>
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
             </Link>
-            <a href="#news" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+            <a 
+              href="#news" 
+              className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group cursor-pointer"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('news')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
               <span>活動訊息</span>
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
             </a>
-            <a href="#media" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+            <a 
+              href="#media" 
+              className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group cursor-pointer"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('media')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
               <span>影音視頻</span>
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
             </a>
-            <Link to="/publications" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+            <Link 
+              to="/publications" 
+              className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group cursor-pointer"
+            >
               <span>出版著作</span>
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
             </Link>
-            <a href="#contact" className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group">
+            <a 
+              href="#contact" 
+              className="relative text-white/90 hover:text-white transition-all duration-300 font-medium tracking-wide group cursor-pointer"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
               <span>聯絡我們</span>
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-oxford-gold transition-all duration-300 group-hover:w-full"></span>
             </a>
@@ -70,11 +97,35 @@ const Header = () => {
         <div className={`lg:hidden transition-all duration-300 overflow-hidden ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
           <nav className="mt-6 pt-6 border-t border-white/20">
             <div className="flex flex-col space-y-6">
-              <Link to="/about" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">關於我們</Link>
-              <a href="#news" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">活動訊息</a>
-              <a href="#media" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">影音視頻</a>
-              <Link to="/publications" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">出版著作</Link>
-              <a href="#contact" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide">聯絡我們</a>
+              <Link to="/about" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide cursor-pointer">關於我們</Link>
+              <a 
+                href="#news" 
+                className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide cursor-pointer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setIsMenuOpen(false);
+                  document.getElementById('news')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >活動訊息</a>
+              <a 
+                href="#media" 
+                className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide cursor-pointer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setIsMenuOpen(false);
+                  document.getElementById('media')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >影音視頻</a>
+              <Link to="/publications" className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide cursor-pointer">出版著作</Link>
+              <a 
+                href="#contact" 
+                className="text-white/90 hover:text-oxford-gold transition-colors py-2 font-medium tracking-wide cursor-pointer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setIsMenuOpen(false);
+                  document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >聯絡我們</a>
               <Button className="professional-button self-start mt-4 bg-oxford-gold hover:bg-oxford-gold/90 text-oxford-blue font-semibold px-6 py-2 shadow-elegant border-0">
                 活動報名
               </Button>
