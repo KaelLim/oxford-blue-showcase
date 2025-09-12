@@ -1,0 +1,165 @@
+key,zh,en
+# Navigation
+nav.about,關於我,About Me
+nav.activities,學術活動,Academic Activities
+nav.videos,演講影片,Lecture Videos
+nav.publications,出版著作,Publications
+nav.contact,聯絡資訊,Contact Info
+nav.contactMe,聯絡我,Contact Me
+nav.backHome,返回首頁,Back to Home
+
+# Hero Section
+hero.tagline,學者 · 作家 · 教育家,Scholar · Author · Educator
+hero.name,何日生 博士,Dr. Rey-Sheng Her
+hero.position,慈濟大學副教授 · 慈濟基金會副執行長,Associate Professor at Tzu Chi University · Deputy CEO of Tzu Chi Foundation
+hero.research,專研宗教社會學、利他主義與社會創新,Specializing in Religious Sociology, Altruism and Social Innovation
+hero.knowDr,認識何博士,Get to Know Dr. Her
+hero.worksResearch,著作與研究,Works & Research
+hero.scrollDown,向下瀏覽,Scroll Down
+hero.stats.books,學術著作,Academic Works
+hero.stats.experience,年研究經驗,Years of Research Experience
+hero.stats.lectures,國際演講,International Lectures
+hero.stats.oxford,牛津大學博士,Oxford PhD
+
+# About Section
+about.title,關於我,About Me
+about.subtitle,Academic Profile & Background,Academic Profile & Background
+about.intro1,融合東西方哲學思維，致力於宗教與人文的學術研究,Integrating Eastern and Western philosophical thinking for academic research in religion and humanities
+about.intro2,何日生博士長期投入慈善志業與學術研究的結合，以實踐驗證理論，以理論指導實踐，開創獨特的學術視野與社會影響力,Dr. Her has long been committed to combining charitable endeavors with academic research, using practice to verify theory and theory to guide practice
+about.background.title,學術背景,Academic Background
+about.background.desc,英國牛津大學社會人類學博士，專研宗教社會學、利他主義與社會創新領域。,PhD in Social Anthropology from Oxford University, specializing in religious sociology, altruism and social innovation.
+about.position.title,現任職務,Current Positions
+about.position.desc,慈濟大學宗教與人文研究所副教授、慈濟基金會副執行長，致力於學術研究與社會實踐。,Associate Professor at Institute of Religion and Humanities, Tzu Chi University; Deputy CEO of Tzu Chi Foundation
+about.research.title,研究領域,Research Areas
+about.research.desc,深耕宗教哲學、社會企業、慈善組織管理等領域，著有多本學術專書與論文。,Specializing in religious philosophy, social enterprise, and charitable organization management
+about.international.title,國際交流,International Exchange
+about.international.desc,經常受邀至國際學術研討會發表論文，與全球學者進行深度學術對話與合作。,Frequently invited to international academic conferences for scholarly dialogue and collaboration
+about.fullBio,完整簡歷,Full Biography
+about.academicWorks,學術著作,Academic Works
+
+# Publications
+pub.title,出版著作,Publications
+pub.subtitle,Publications & Academic Works,Publications & Academic Works
+pub.categoriesTitle,研究領域分類,Research Categories
+pub.featured,重點著作,Featured Work
+pub.complete,完整著作列表,Complete Publications
+pub.totalBooks,共 {count} 本著作,{count} Publications Total
+pub.page,第 {current} / {total} 頁,Page {current} of {total}
+pub.viewMode.grid,網格,Grid
+pub.viewMode.list,列表,List
+pub.viewMode.timeline,時間軸,Timeline
+pub.prevPage,上一頁,Previous
+pub.nextPage,下一頁,Next
+pub.purchase,購買,Purchase
+pub.details,詳情,Details
+pub.readMore,閱讀詳情,Read More
+pub.purchaseLink,購買連結,Purchase Link
+pub.awards,獲獎紀錄,Awards
+pub.publisher,出版社,Publisher
+pub.categories.all,全部,All
+pub.categories.buddhist,佛教哲學,Buddhist Philosophy
+pub.categories.economics,經濟哲學,Economic Philosophy
+pub.categories.religious,宗教哲學,Religious Philosophy
+pub.categories.journalism,新聞傳播,Journalism
+pub.categories.medical,醫學人文,Medical Humanities
+pub.categories.others,其他,Others
+
+# Media/Videos
+media.title,影音視頻,Videos & Media
+media.subtitle,精選學術講座與研討會視頻,Selected Academic Lectures and Conference Videos
+media.showPlaylist,顯示播放清單,Show Playlist
+media.hidePlaylist,隱藏播放清單,Hide Playlist
+media.youtube,YouTube,YouTube
+media.rss,RSS,RSS
+media.loading,載入影片中...,Loading videos...
+media.error,無法載入最新影片，顯示範例內容。,Unable to load latest videos, showing sample content.
+media.play,播放,Play
+media.subscribe,訂閱我們的 YouTube 頻道,Subscribe to Our YouTube Channel
+media.rssDesc,透過 RSS Feed 即時獲取最新影片更新通知,Get real-time notifications for new video updates via RSS Feed
+
+# Contact
+contact.title,聯絡資訊,Contact Information
+contact.getInTouch,與我聯繫,Get In Touch
+contact.email,電子郵件,Email
+contact.phone,電話,Phone
+contact.address,地址,Address
+contact.office,辦公室,Office
+contact.social,社群媒體,Social Media
+
+# Footer
+footer.rights,版權所有,All Rights Reserved
+footer.academic,學術網站,Academic Website
+
+# Events/Activities
+events.title,學術活動,Academic Activities
+events.subtitle,最新學術活動與講座資訊,Latest Academic Activities and Lecture Information
+events.upcoming,即將舉行,Upcoming
+events.past,過往活動,Past Events
+events.featured,精選活動,Featured Events
+events.register,報名參加,Register
+events.registerNow,立即報名,Register Now
+events.registrationClosed,報名已截止,Registration Closed
+events.eventFull,活動已滿額,Event Full
+events.free,免費,Free
+events.date,活動日期,Event Date
+events.time,活動時間,Event Time
+events.venue,活動地點,Venue
+events.speaker,主講人,Speaker
+events.capacity,容量,Capacity
+events.participants,參與人數,Participants
+events.available,尚有名額,Available
+events.deadline,報名截止,Registration Deadline
+events.description,活動描述,Event Description
+events.details,活動詳情,Event Details
+events.viewDetails,查看詳情,View Details
+events.backToEvents,返回活動列表,Back to Events
+events.categories.all,全部活動,All Events
+events.categories.lecture,學術演講,Lectures
+events.categories.conference,學術會議,Conferences
+events.categories.workshop,工作坊,Workshops
+events.categories.seminar,研討會,Seminars
+events.categories.public,公開活動,Public Events
+events.filter.type,活動類型,Event Type
+events.filter.month,月份,Month
+events.filter.clear,清除篩選,Clear Filters
+events.noEvents,目前沒有活動,No events available
+events.loadMore,載入更多,Load More
+
+# Event Registration
+eventReg.title,活動報名,Event Registration
+eventReg.personalInfo,個人資訊,Personal Information
+eventReg.additionalInfo,額外資訊,Additional Information
+eventReg.name,姓名,Full Name
+eventReg.email,電子信箱,Email Address
+eventReg.phone,聯絡電話,Phone Number
+eventReg.organization,服務機構,Organization
+eventReg.jobTitle,職稱,Job Title
+eventReg.dietary,飲食需求,Dietary Requirements
+eventReg.specialNeeds,特殊需求,Special Needs
+eventReg.howDidYouHear,如何得知此活動,How did you hear about this event
+eventReg.submitRegistration,提交報名,Submit Registration
+eventReg.submitting,提交中...,Submitting...
+eventReg.success,報名成功！,Registration Successful!
+eventReg.successMessage,您已成功報名此活動，我們將發送確認郵件至您的信箱。,You have successfully registered for this event. We will send a confirmation email to your inbox.
+eventReg.error,報名失敗,Registration Failed
+eventReg.alreadyRegistered,您已經報名過此活動,You have already registered for this event
+eventReg.required,必填欄位,Required field
+eventReg.terms,我同意活動條款與條件,I agree to the terms and conditions
+
+# Event Status
+eventStatus.upcoming,即將舉行,Upcoming
+eventStatus.ongoing,進行中,Ongoing
+eventStatus.completed,已結束,Completed
+eventStatus.cancelled,已取消,Cancelled
+
+# Common
+common.loading,載入中...,Loading...
+common.error,發生錯誤,Error occurred
+common.close,關閉,Close
+common.open,開啟,Open
+common.more,更多,More
+common.less,較少,Less
+common.save,儲存,Save
+common.cancel,取消,Cancel
+common.submit,提交,Submit
+common.confirm,確認,Confirm

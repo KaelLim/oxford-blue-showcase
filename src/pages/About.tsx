@@ -77,7 +77,7 @@ const About = () => {
               <h1 className="text-4xl md:text-5xl font-bold mb-2">關於我們</h1>
               <p className="text-xl text-white/90">About Our Leadership</p>
             </div>
-            <div className="hidden md:block w-24 h-24 bg-white/10 rounded-full border border-white/20 flex items-center justify-center">
+            <div className="hidden md:flex w-24 h-24 bg-white/10 rounded-full border border-white/20 items-center justify-center">
               <GraduationCap className="w-12 h-12 text-white" />
             </div>
           </div>
